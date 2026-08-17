@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Veta Finance - Financial products, ready to distribute</title>
+  <meta name="description" content="Veta Finance turns approved financial product terms into governed software interfaces for distribution, qualification, quoting and execution.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="nav shell">
+    <a class="brand" href="#top" aria-label="Veta Finance home">
+      <span>VETA FINANCE</span>
+      <small>BUILT ON VETA GATE</small>
+    </a>
+    <div class="nav-links">
+      <a href="#products">Products</a>
+      <a href="#workflow">Product MCP</a>
+      <a href="#control">Controls</a>
+    </div>
+    <a class="nav-cta" href="mailto:official@vishwanetwork.xyz?subject=Veta%20Finance%20pilot">Start a pilot <span>↗</span></a>
+  </nav>
+
+  <main>
+    <section class="hero shell" id="top">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="live-dot"></span> Product software for financial products</div>
+        <h1>Financial products,<br><em>ready to distribute.</em></h1>
+        <p class="hero-dek">Veta Finance turns approved product terms into distribution-ready software. Banks, treasury platforms and AI channels can discover the product, qualify demand and request a quote through one governed interface.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="mailto:official@vishwanetwork.xyz?subject=Bring%20a%20product%20to%20Veta%20Finance">Bring us a product <span>→</span></a>
+          <a class="button button-ghost" href="#workflow">Watch a request run</a>
+        </div>
+        <div class="hero-footnote">Provider-owned. Policy-bound. Auditable.</div>
+      </div>
+
+      <div class="hero-product reveal delay-1" aria-label="Illustrative Product MCP request console">
+        <div class="console-top">
+          <div class="console-title"><span class="status-dot"></span> PRODUCT_MCP / LIVE TRACE</div>
+          <div class="console-id">REQ-0417</div>
+        </div>
+        <div class="product-identity">
+          <div>
+            <span class="micro">SELECTED PRODUCT</span>
+            <h2>USD / EUR<br>FX FORWARD</h2>
+          </div>
+          <span class="tag tag-green">QUOTE ENABLED</span>
+        </div>
+        <div class="request-grid">
+          <div><span class="micro">ENTITY</span><strong>Verified business</strong></div>
+          <div><span class="micro">NOTIONAL</span><strong>USD 250,000</strong></div>
+          <div><span class="micro">TENOR</span><strong>90 days</strong></div>
+          <div><span class="micro">CHANNEL</span><strong>Approved assistant</strong></div>
+        </div>
+        <div class="trace" id="heroTrace">
+          <div class="trace-row active"><span>01</span><p>Read current product definition</p><b>PASS</b></div>
+          <div class="trace-row"><span>02</span><p>Check entity and jurisdiction</p><b>WAIT</b></div>
+          <div class="trace-row"><span>03</span><p>Apply provider limits</p><b>WAIT</b></div>
+          <div class="trace-row"><span>04</span><p>Return next permitted action</p><b>WAIT</b></div>
+        </div>
+        <div class="console-output">
+          <span class="micro">CURRENT OUTPUT</span>
+          <strong id="heroOutput">Reading approved product rules...</strong>
+        </div>
+        <div class="illustrative">ILLUSTRATIVE INTERFACE</div>
+      </div>
+    </section>
+
+    <section class="signal-strip">
+      <div class="shell strip-inner">
+        <span class="micro">ONE PRODUCT DEFINITION</span>
+        <div class="strip-line"></div>
+        <strong>DISCOVER</strong><span>→</span><strong>QUALIFY</strong><span>→</span><strong>QUOTE</strong><span>→</span><strong>TRANSACT</strong>
+      </div>
+    </section>
+
+    <section class="products section shell" id="products">
+      <div class="section-head reveal">
+        <div>
+          <span class="section-number">01 / DISTRIBUTION REGISTRY</span>
+          <h2>Each product carries<br>its distribution rules.</h2>
+        </div>
+        <p>This is not a product catalog. Each entry combines the financial product with its audience rules, channel permissions, quote path and required evidence.</p>
+      </div>
+
+      <div class="product-grid">
+        <article class="product-card featured reveal" data-product="fx">
+          <div class="card-top"><span>FX-001</span><span class="tag tag-green">QUOTE ENABLED</span></div>
+          <div class="product-symbol">FX</div>
+          <h3>FX Forward</h3>
+          <p>Entity eligibility, tenor limits and quote requests resolved for approved distribution.</p>
+          <dl class="distribution-meta"><div><dt>CHANNELS</dt><dd>Bank portal · Treasury API · AI assistant</dd></div><div><dt>NEXT ACTION</dt><dd>Request provider quote</dd></div></dl>
+          <div class="capabilities"><span>DISCOVER</span><span>QUALIFY</span><span>QUOTE</span></div>
+          <button type="button" data-load-spec="fx">View distribution spec <span>↓</span></button>
+        </article>
+        <article class="product-card reveal delay-1" data-product="fund">
+          <div class="card-top"><span>CF-014</span><span class="tag">DISCOVERABLE</span></div>
+          <div class="product-symbol muted-symbol">CF</div>
+          <h3>Cash Fund</h3>
+          <p>Approved materials and investor qualification rules prepared for connected channels.</p>
+          <dl class="distribution-meta"><div><dt>CHANNELS</dt><dd>Bank portal · Treasury platform</dd></div><div><dt>NEXT ACTION</dt><dd>Check subscription eligibility</dd></div></dl>
+          <div class="capabilities"><span>DISCOVER</span><span>QUALIFY</span></div>
+          <button type="button" data-load-spec="fund">View distribution spec <span>↓</span></button>
+        </article>
+        <article class="product-card reveal delay-2" data-product="structured">
+          <div class="card-top"><span>SP-009</span><span class="tag tag-outline">POLICY REVIEW</span></div>
+          <div class="product-symbol muted-symbol">SP</div>
+          <h3>Structured Product</h3>
+          <p>Complex terms normalized into checks before a channel can present the product.</p>
+          <dl class="distribution-meta"><div><dt>CHANNELS</dt><dd>Adviser workflow · Private bank</dd></div><div><dt>NEXT ACTION</dt><dd>Complete provider review</dd></div></dl>
+          <div class="capabilities"><span>INGEST</span><span>NORMALIZE</span></div>
+          <button type="button" data-load-spec="structured">View distribution spec <span>↓</span></button>
+        </article>
+      </div>
+      <div class="distribution-spec reveal" id="distributionSpec">
+        <div class="spec-heading">
+          <div><span class="micro">DISTRIBUTION SPECIFICATION / <b id="specId">FX-001</b></span><h3 id="specName">USD / EUR FX Forward</h3></div>
+          <span class="tag tag-green" id="specStatus">QUOTE ENABLED</span>
+        </div>
+        <div class="spec-grid">
+          <div><span class="micro">PRODUCT DEFINITION</span><p id="specTerms">Currencies, tenor range, settlement convention and provider quote route.</p></div>
+          <div><span class="micro">WHO MAY SEE IT</span><p id="specAudience">Verified businesses in provider-approved jurisdictions.</p></div>
+          <div><span class="micro">CHANNEL PERMISSIONS</span><p id="specChannels">Discover, qualify and prepare_quote. No channel can set price or execute directly.</p></div>
+          <div><span class="micro">RETURNED EVIDENCE</span><p id="specEvidence">Product version, eligibility result, quote request and provider response.</p></div>
+        </div>
+        <div class="spec-foot"><span>Source: provider-approved material</span><span>System of record: provider</span><span>Execution: existing rails</span></div>
+      </div>
+      <p class="disclosure">Illustrative product categories and distribution paths. Availability depends on provider terms, connected institutions and configured policy.</p>
+    </section>
+
+    <section class="workflow section" id="workflow">
+      <div class="shell">
+        <div class="section-head light reveal">
+          <div>
+            <span class="section-number">02 / DISTRIBUTION PATH</span>
+            <h2>One product definition.<br>Every approved channel.</h2>
+          </div>
+          <p>A channel does not receive a generic API. It receives the product information and actions allowed for that channel, entity and request.</p>
+        </div>
+
+        <div class="distribution-rail reveal" aria-label="Financial product distribution path">
+          <div><small>PRODUCT OWNER</small><strong>Terms · pricing · execution</strong></div><span>→</span>
+          <div class="rail-core"><small>VETA FINANCE</small><strong>Distribution specification</strong></div><span>→</span>
+          <div><small>APPROVED CHANNELS</small><strong>Bank · platform · AI assistant</strong></div><span>→</span>
+          <div><small>QUALIFIED DEMAND</small><strong>Quote or next allowed action</strong></div>
+        </div>
+
+        <div class="workflow-frame reveal">
+          <div class="stage-list" role="tablist" aria-label="Product workflow stages">
+            <button class="stage active" data-stage="discover" role="tab" aria-selected="true"><span>01</span><div><strong>Discover</strong><small>Find an approved product</small></div><i>↗</i></button>
+            <button class="stage" data-stage="qualify" role="tab" aria-selected="false"><span>02</span><div><strong>Qualify</strong><small>Check entity and context</small></div><i>↗</i></button>
+            <button class="stage" data-stage="quote" role="tab" aria-selected="false"><span>03</span><div><strong>Quote</strong><small>Request current terms</small></div><i>↗</i></button>
+            <button class="stage" data-stage="transact" role="tab" aria-selected="false"><span>04</span><div><strong>Transact</strong><small>Authorize the next action</small></div><i>↗</i></button>
+          </div>
+
+          <div class="stage-panel">
+            <div class="panel-bar"><span id="stageEndpoint">products.search</span><span>PRODUCT MCP</span></div>
+            <div class="panel-request">
+              <span class="micro">REQUEST</span>
+              <pre id="stageRequest">{
+  "currency_pair": "USD/EUR",
+  "entity_type": "verified_business",
+  "tenor_days": 90
+}</pre>
+            </div>
+            <div class="panel-divider"><span>POLICY RESOLUTION</span><i></i><b id="policyStatus">4 MATCHES</b></div>
+            <div class="panel-result">
+              <span class="micro">RETURNED TO CHANNEL</span>
+              <h3 id="stageTitle">Four approved products match this context.</h3>
+              <p id="stageBody">The channel receives product metadata and the actions it may request. Restricted products remain hidden.</p>
+              <div class="result-chips" id="stageChips"><span>FX Forward</span><span>USD Deposit</span><span>Cash Fund</span><span>+1</span></div>
+            </div>
+            <div class="evidence-row"><span>Policy version 4.2</span><span>Request logged</span><span>Provider scope applied</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="control section shell" id="control">
+      <div class="section-head reveal">
+        <div>
+          <span class="section-number">03 / PROVIDER CONTROL</span>
+          <h2>The product owner<br>keeps the controls.</h2>
+        </div>
+        <p>Veta Finance does not replace the provider or its system of record. It publishes approved capabilities and applies the provider's rules before a channel receives the next action.</p>
+      </div>
+
+      <div class="control-grid">
+        <div class="policy-card reveal">
+          <div class="policy-head"><span>PROVIDER POLICY / FX-001</span><span class="tag tag-green">ACTIVE</span></div>
+          <div class="policy-row"><span>Approved channels</span><strong>Bank portal, assistant API</strong><b>ENFORCED</b></div>
+          <div class="policy-row"><span>Jurisdictions</span><strong>Provider-defined allow list</strong><b>ENFORCED</b></div>
+          <div class="policy-row"><span>Quote threshold</span><strong>Manual approval above cap</strong><b>ENFORCED</b></div>
+          <div class="policy-row"><span>Evidence</span><strong>Request, decision, receipt</strong><b>RECORDED</b></div>
+        </div>
+        <div class="control-copy reveal delay-1">
+          <div class="control-point"><span>01</span><div><h3>One version of the product</h3><p>Terms, limits and permitted actions are resolved into a provider-approved definition.</p></div></div>
+          <div class="control-point"><span>02</span><div><h3>Least-privilege access</h3><p>Each channel sees only the capabilities and products assigned to its scope.</p></div></div>
+          <div class="control-point"><span>03</span><div><h3>Evidence returns with the action</h3><p>Requests, checks and outcomes are recorded for review. Execution remains on existing rails.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="responsibility section">
+      <div class="shell">
+        <div class="section-head light reveal">
+          <div>
+            <span class="section-number">04 / WHO DOES WHAT</span>
+            <h2>Distribution changes.<br>Ownership does not.</h2>
+          </div>
+          <p>The provider remains responsible for the product, price and execution. Veta Finance makes the approved distribution path callable. Veta Gate keeps every request inside the provider's rules.</p>
+        </div>
+        <div class="responsibility-grid reveal">
+          <article><span class="micro">PRODUCT OWNER</span><h3>Owns the financial product.</h3><ul><li>Approves terms and eligible audiences</li><li>Provides pricing or quote response</li><li>Executes on existing rails</li><li>Remains the system of record</li></ul></article>
+          <article class="responsibility-focus"><span class="micro">VETA FINANCE</span><h3>Owns the distribution interface.</h3><ul><li>Structures the distribution specification</li><li>Publishes permitted product capabilities</li><li>Routes qualified demand</li><li>Returns the next allowed action</li></ul></article>
+          <article><span class="micro">VETA GATE</span><h3>Owns the control decision.</h3><ul><li>Identifies the requesting channel</li><li>Applies policy and approval rules</li><li>Limits each channel's permissions</li><li>Records the decision and evidence</li></ul></article>
+        </div>
+        <p class="responsibility-answer reveal">Veta Gate is not a second product story. It is why a provider can expose a financial product to new channels without exposing unrestricted actions.</p>
+      </div>
+    </section>
+
+    <section class="closing shell">
+      <div class="closing-card reveal">
+        <div>
+          <span class="section-number">START WITH ONE PRODUCT</span>
+          <h2>Turn one approved product<br>into a working interface.</h2>
+        </div>
+        <div class="closing-side">
+          <ol>
+            <li><span>01</span>Send the approved material</li>
+            <li><span>02</span>Resolve rules and permitted actions</li>
+            <li><span>03</span>Publish a working Product MCP pilot</li>
+          </ol>
+          <a class="button button-primary mint" href="mailto:official@vishwanetwork.xyz?subject=Veta%20Finance%20pilot">Start a pilot <span>→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer shell">
+    <div class="brand inverse"><span>VETA FINANCE</span><small>BUILT ON VETA GATE</small></div>
+    <p>Infrastructure software for controlled financial product distribution.</p>
+    <div class="footer-links"><a href="mailto:official@vishwanetwork.xyz">Contact</a><a href="#top">Back to top ↑</a></div>
+    <small class="legal">Veta Finance does not custody customer funds or private keys, provide investment advice, guarantee distribution, or replace a provider's terms or system of record. Interfaces shown are illustrative.</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
